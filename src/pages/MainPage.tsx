@@ -6,9 +6,10 @@ import {
     ClassOverviewCards, 
     ClassFilterTabs, 
     LeaderboardTable,
-    LearningProgrammeWidget 
+    LearningProgrammeWidget,
+    PeopleWhoMayHelp 
 } from '../components';
-import { mockClassData, mockStudentData } from '../data/mockData';
+import { mockClassData, mockStudentData, mockSupportCategories, mockSupportTotalCount } from '../data/mockData';
 import { 
     createTabsFromStudentData, 
     createLeaderboardData, 
@@ -179,6 +180,22 @@ export const MainPage = () => {
                                         Error loading learning data
                                     </div>
                                 )}
+                                <div style={{ marginTop: '24px' }}>
+                                    <PeopleWhoMayHelp
+                                        categories={mockSupportCategories}
+                                        totalCount={mockSupportTotalCount}
+                                        onContactChat={(person) => {
+                                            if (person.chatLink) {
+                                                window.open(person.chatLink, '_blank', 'noopener,noreferrer');
+                                            }
+                                        }}
+                                        onContactEmail={(person) => {
+                                            if (person.email) {
+                                                window.location.href = `mailto:${encodeURIComponent(person.email)}`;
+                                            }
+                                        }}
+                                    />
+                                </div>
                             </div>
                         </FlexCell>
                     </FlexRow>

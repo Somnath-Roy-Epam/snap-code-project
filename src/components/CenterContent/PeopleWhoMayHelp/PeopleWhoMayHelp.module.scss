@@ -1,0 +1,67 @@
+/* People Who May Help Widget - Following Figma Design */
+
+.widgetContainer {
+  max-width: 320px;
+  min-width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--cui-color-border-default);
+  background: var(--cui-color-surface-main);
+  box-shadow: var(--cui-shadow-level-1);
+}
+
+/* Header Section */
+.header {
+  margin-bottom: 16px;
+}
+
+/* Category Section */
+.categorySection {
+  margin-bottom: 16px;
+
+  &:last-of-type {
+    margin-bottom: 8px;
+  }
+}
+
+.categoryHeader {
+  margin-bottom: 8px;
+}
+
+.categoryLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Person Row */
+.personRow {
+  padding: 6px 0;
+}
+
+.personName {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.personTitle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Action Icons */
+.actionIcons {
+  flex-shrink: 0;
+}
+
+/* Show All Link */
+.showAllRow {
+  margin-top: 8px;
+  padding-top: 4px;
+}
