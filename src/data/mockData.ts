@@ -1,4 +1,5 @@
 import { RawStudentData, createClassMetadata, createTabsFromStudentData, createLeaderboardData, updateTabActiveState, getTabCount } from '../utils/dataUtils';
+import { SupportCategory } from '../components/CenterContent/PeopleWhoMayHelp';
 
 // Raw student data that will be processed - Using Class A, B, C as per Figma design
 export const mockStudentData: RawStudentData[] = [
@@ -78,6 +79,78 @@ export const mockStudentData: RawStudentData[] = [
   { id: 'student-69', name: 'Leo Price', className: 'Class C', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=leo', score: 83, title: 'Trainee Tester' },
   { id: 'student-70', name: 'Aurora Bennett', className: 'Class C', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=aurora', score: 87, title: 'Graduate Tester' }
 ];
+
+// Support network data for "People who may help" widget (ADO #10)
+export const mockSupportCategories: SupportCategory[] = [
+  {
+    id: 'curator',
+    label: 'CURATOR',
+    tooltip: 'Your assigned curator for guidance and oversight',
+    people: [
+      {
+        id: 'curator-1',
+        name: 'Andry Mahomedov',
+        title: 'Experience Design Manager',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=andry',
+        email: 'andry_mahomedov@epam.com',
+        chatLink: 'https://teams.microsoft.com/l/chat/0/0?users=andry_mahomedov@epam.com',
+      },
+    ],
+  },
+  {
+    id: 'trainers',
+    label: 'TRAINERS',
+    tooltip: 'Trainers providing technical and soft-skill sessions',
+    people: [
+      {
+        id: 'trainer-1',
+        name: 'Mykhaylo Klarkov',
+        title: 'Director, Experience Design',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=mykhaylo',
+        email: 'mykhaylo_klarkov@epam.com',
+        chatLink: 'https://teams.microsoft.com/l/chat/0/0?users=mykhaylo_klarkov@epam.com',
+      },
+      {
+        id: 'trainer-2',
+        name: 'Elena Petrova',
+        title: 'Senior Training Specialist',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=elena',
+        email: 'elena_petrova@epam.com',
+      },
+    ],
+  },
+  {
+    id: 'mentors',
+    label: 'MENTORS',
+    tooltip: 'Mentors for day-to-day help and career advice',
+    people: [
+      {
+        id: 'mentor-1',
+        name: 'Alex Holovyatynskyi',
+        title: 'Senior People Advisory Specialist',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=alex-h',
+        email: 'alex_holovyatynskyi@epam.com',
+        chatLink: 'https://teams.microsoft.com/l/chat/0/0?users=alex_holovyatynskyi@epam.com',
+      },
+      {
+        id: 'mentor-2',
+        name: 'Sofia Kravchenko',
+        title: 'Lead Software Engineer',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=sofia',
+        email: 'sofia_kravchenko@epam.com',
+      },
+      {
+        id: 'mentor-3',
+        name: 'Dmytro Bondarenko',
+        title: 'Engineering Manager',
+        avatarUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=dmytro',
+        email: 'dmytro_bondarenko@epam.com',
+      },
+    ],
+  },
+];
+
+export const mockSupportTotalCount = 6;
 
 // Data manipulation utilities
 export const DataUtils = {
